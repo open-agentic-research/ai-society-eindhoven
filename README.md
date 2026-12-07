@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://github.com/open-agentic-research"><img src="https://raw.githubusercontent.com/open-agentic-research/.github/main/brand/oar-logo.png" alt="Open Agentic Research" width="160"></a>
+</p>
+
 # AI & Society Eindhoven
 
 An open research space exploring how artificial intelligence is changing society in the Eindhoven region.
